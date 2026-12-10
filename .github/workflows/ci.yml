@@ -122,34 +122,34 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: catalog
-        run: npx -y @chesterbrains/translify-cli@0.8.0 status
+        run: npx -y @chesterbrains/translify-cli@0.16.1 status
         working-directory: catalog
         env: { TRANSLIFY_SECRET_KEY: '${{ secrets.TRANSLIFY_SECRET_KEY }}' }
       - name: flutter-arb
-        run: npx -y @chesterbrains/translify-cli@0.8.0 status --from env:production
+        run: npx -y @chesterbrains/translify-cli@0.16.1 status --from env:production
         working-directory: examples/flutter-arb
         env: { TRANSLIFY_SECRET_KEY: '${{ secrets.TRANSLIFY_SECRET_KEY }}' }
       - name: angular-xliff
-        run: npx -y @chesterbrains/translify-cli@0.8.0 status --from env:production
+        run: npx -y @chesterbrains/translify-cli@0.16.1 status --from env:production
         working-directory: examples/angular-xliff
         env: { TRANSLIFY_SECRET_KEY: '${{ secrets.TRANSLIFY_SECRET_KEY }}' }
       - name: ios-xcstrings
-        run: npx -y @chesterbrains/translify-cli@0.8.0 status --from env:production
+        run: npx -y @chesterbrains/translify-cli@0.16.1 status --from env:production
         working-directory: examples/ios-xcstrings
         env: { TRANSLIFY_SECRET_KEY: '${{ secrets.TRANSLIFY_SECRET_KEY }}' }
       - name: android-xml
-        run: npx -y @chesterbrains/translify-cli@0.9.0 status --from env:production
+        run: npx -y @chesterbrains/translify-cli@0.16.1 status --from env:production
         working-directory: examples/android-xml
         env: { TRANSLIFY_SECRET_KEY: '${{ secrets.TRANSLIFY_SECRET_KEY }}' }
       - name: ios-strings
-        run: npx -y @chesterbrains/translify-cli@0.10.1 status --from env:production
+        run: npx -y @chesterbrains/translify-cli@0.16.1 status --from env:production
         working-directory: examples/ios-strings
         env: { TRANSLIFY_SECRET_KEY: '${{ secrets.TRANSLIFY_SECRET_KEY }}' }
       - name: rails-yaml
-        run: npx -y @chesterbrains/translify-cli@0.11.1 status --from env:production
+        run: npx -y @chesterbrains/translify-cli@0.16.1 status --from env:production
         working-directory: examples/rails-yaml
         env: { TRANSLIFY_SECRET_KEY: '${{ secrets.TRANSLIFY_SECRET_KEY }}' }
       - name: symfony-yaml
-        run: npx -y @chesterbrains/translify-cli@0.12.1 status --from env:production
+        run: npx -y @chesterbrains/translify-cli@0.16.1 status --from env:production
         working-directory: examples/symfony-yaml
         env: { TRANSLIFY_SECRET_KEY: '${{ secrets.TRANSLIFY_SECRET_KEY }}' }
