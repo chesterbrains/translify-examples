@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_arb_example/l10n/app_localizations.dart';
 import 'package:flutter_arb_example/main.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 Future<void> pumpIn(WidgetTester tester, Locale locale) async {
   await tester.pumpWidget(CartApp(initialLocale: locale));
