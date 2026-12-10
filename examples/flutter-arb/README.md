@@ -8,7 +8,7 @@ CI ──npx translify pull──▶ lib/l10n/app_*.arb ──flutter gen-l10n�
 
 ## Run it
 
-The pulled ARB files are committed, so this works with no key:
+The pulled ARB files are committed, so this works with no key. It needs Flutter 3.47 or newer (Material comes from the `material_ui` package):
 
 ```sh
 flutter pub get      # also runs gen-l10n (pubspec: generate: true)
